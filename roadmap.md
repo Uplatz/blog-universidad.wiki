@@ -1,1 +1,1 @@
-![This is the final document](https://imgur.com/a/G8pma)a
+![](https://i.imgur.com/MtHrqjt.png)![This is the final document]
